@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Survos\MeiliBundle\Tool;
 
-use Mcp\Capability\Attribute\McpTool;
+use Mcp\Server\Capability\Attribute\McpTool;
 use Meilisearch\Exceptions\ApiException;
 use Survos\MeiliBundle\Service\MeiliService;
 use Survos\MeiliBundle\Service\ResultNormalizer;
